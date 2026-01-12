@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance Function</title>
+</head>
+<body>
+    <button onclick="" class="js-click">Click</button>
+    <script>
+
+        /*
+        const regularFunction = function(param, param2){
+            console.log('hello');
+            return 5;
+        };
+
+        const  arrowFunction=(param, param2)=>{
+            console.log('hello');
+            return 5;
+        };
+        arrowFunction();
+
+        const oneParam = param =>{
+            console.log(param + 1 );
+        };
+        oneParam(2);
+        
+
+        const oneline= () => 2+3;
+        console.log(oneline());
+
+        [
+            'make dinner',
+            'wash dishes',
+            'watch youtube'
+        ].forEach((value, index)=>{
+            if(value ==='wash dishes'){
+                return;
+            }
+        });
+
+        function autoPlay(){
+            if(!isAutoPlaying){
+                intervalId = setInterval(() => {
+                    const playerMove = pickComputerMove();
+                    playgame(playerMove);
+                }, 1000);
+                isAutoPlaying = true;
+            } else {
+                clearInterval(intervalId);
+                isAutoPlaying = false;
+            }
+        }
+
+        function playgame(player){
+            const computermove = computer();
+            let result = '';
+            if (player === computermove) {
+                result = 'Tie!';
+            } 
+            else if (
+                (player === 'Rock' && computermove === 'Scissors') ||
+                (player === 'Paper' && computermove === 'Rock') ||
+                (player === 'Scissors' && computermove === 'Paper')
+            ) {
+                result = 'You win 🎉';
+            } 
+            else {
+                result = 'You lose 😢';
+            }
+            document.querySelector('.choice').innerHTML =
+                `You choice: <b>${player}</b> - Computure choice: 
+                <b>${computermove}</b>`;
+            document.querySelector('.result').innerHTML = result;
+        }
+
+         function computer(){
+            const valuecomputer= Math.random();
+            let resultcom='';
+            if(valuecomputer >0 && valuecomputer<=1/3){
+                resultcom='Rock';
+            } else if(valuecomputer >1/3 && valuecomputer<=2/3){
+                resultcom='Paper';
+            } else if(valuecomputer >2/3 & valuecomputer<=1){
+                resultcom='Scissors';
+            }
+            return resultcom;
+        }
+            */
+    const buttonElement = document.querySelector('.js-click');
+    const eventListener = () =>{
+        console.log('click');
+    };
+    buttonElement.removeEventListener('click', eventListener);
+    buttonElement.addEventListener('click', ()=>{
+        console.log('hspasr');
+    });
+    buttonElement.addEventListener('click', ()=>{
+        console.log('click 2 ');
+    });
+    </script>
+</body>
+</html>
